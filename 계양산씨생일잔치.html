@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>계양산씨 생일잔치 — 이아예술컴퍼니</title>
+<meta name="description" content="2026 인천문화재단 꿈다락 문화예술학교 선정 프로그램. 계양산씨의 생일잔치를 함께 만들어갈 참여자를 모집합니다.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600&family=Noto+Sans+KR:wght@400;500&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #1a1814;
+    --ink-mid: #4a4740;
+    --ink-light: #8a8780;
+    --paper: #f7f4ee;
+    --paper-warm: #efe9de;
+    --accent: #3b5e3a;
+    --accent-light: #e8f0e7;
+    --border: rgba(26,24,20,0.12);
+  }
+
+  html, body {
+    min-height: 100%;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Noto Sans KR', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 2rem 1.25rem;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .badge {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    background: var(--accent-light);
+    border: 1px solid rgba(59,94,58,0.2);
+    border-radius: 20px;
+    padding: 4px 14px;
+    margin-bottom: 1.5rem;
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 500;
+  }
+
+  .title-block {
+    text-align: center;
+    margin-bottom: 2.5rem;
+  }
+
+  .title-ko {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    color: var(--ink);
+    margin-bottom: 0.6rem;
+  }
+
+  .title-sub {
+    font-size: 13px;
+    color: var(--ink-light);
+    line-height: 1.6;
+    font-weight: 400;
+  }
+
+  .divider {
+    width: 32px;
+    height: 1px;
+    background: var(--border);
+    margin: 0 auto 2rem;
+  }
+
+  .links {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 2.5rem;
+  }
+
+  .link-btn {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 20px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    text-decoration: none;
+    color: var(--ink);
+    transition: background 0.15s, border-color 0.15s, transform 0.1s;
+    cursor: pointer;
+  }
+
+  .link-btn:hover {
+    background: var(--paper-warm);
+    border-color: rgba(26,24,20,0.22);
+  }
+
+  .link-btn:active {
+    transform: scale(0.985);
+  }
+
+  .link-btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+
+  .link-btn.primary:hover {
+    background: #2f4c2e;
+    border-color: #2f4c2e;
+  }
+
+  .btn-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: rgba(255,255,255,0.15);
+  }
+
+  .link-btn:not(.primary) .btn-icon {
+    background: var(--accent-light);
+  }
+
+  .btn-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .link-btn:not(.primary) .btn-icon svg {
+    stroke: var(--accent);
+  }
+
+  .link-btn.primary .btn-icon svg {
+    stroke: #fff;
+  }
+
+  .btn-text {
+    flex: 1;
+  }
+
+  .btn-label {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 2px;
+  }
+
+  .btn-desc {
+    font-size: 12px;
+    opacity: 0.65;
+    font-weight: 400;
+  }
+
+  .btn-arrow {
+    opacity: 0.4;
+    flex-shrink: 0;
+  }
+
+  .link-btn.primary .btn-arrow { opacity: 0.7; }
+
+  .info-block {
+    width: 100%;
+    background: var(--paper-warm);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-bottom: 2rem;
+  }
+
+  .info-row {
+    display: flex;
+    gap: 10px;
+    font-size: 12.5px;
+    color: var(--ink-mid);
+    line-height: 1.5;
+    padding: 5px 0;
+  }
+
+  .info-row + .info-row {
+    border-top: 1px solid var(--border);
+  }
+
+  .info-label {
+    color: var(--ink-light);
+    font-weight: 500;
+    flex-shrink: 0;
+    width: 36px;
+  }
+
+  .footer {
+    font-size: 11.5px;
+    color: var(--ink-light);
+    text-align: center;
+    line-height: 1.7;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .wrap > * {
+      animation: fadein 0.4s ease both;
+    }
+    .wrap > *:nth-child(2) { animation-delay: 0.06s; }
+    .wrap > *:nth-child(3) { animation-delay: 0.1s; }
+    .wrap > *:nth-child(4) { animation-delay: 0.14s; }
+    .wrap > *:nth-child(5) { animation-delay: 0.18s; }
+    .wrap > *:nth-child(6) { animation-delay: 0.22s; }
+    @keyframes fadein {
+      from { opacity: 0; transform: translateY(8px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <span class="badge">2026 꿈다락 문화예술학교</span>
+
+  <div class="title-block">
+    <h1 class="title-ko">계양산씨<br>생일잔치</h1>
+    <p class="title-sub">이아예술컴퍼니 · 인천문화재단</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <nav class="links" aria-label="주요 링크">
+
+    <a class="link-btn" href="https://blog.naver.com/2a-artcompany/224316629356" target="_blank" rel="noopener">
+      <div class="btn-icon" aria-hidden="true">
+        <svg fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+      </div>
+      <div class="btn-text">
+        <div class="btn-label">프로그램 소개 보기</div>
+        <div class="btn-desc">일정 · 활동 내용 · 필독 안내</div>
+      </div>
+      <svg class="btn-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+    </a>
+
+    <a class="link-btn primary" href="https://m.site.naver.com/29MGJ" target="_blank" rel="noopener">
+      <div class="btn-icon" aria-hidden="true">
+        <svg fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+        </svg>
+      </div>
+      <div class="btn-text">
+        <div class="btn-label">참여 신청하기</div>
+        <div class="btn-desc">선착순 · 참여비 무료</div>
+      </div>
+      <svg class="btn-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+    </a>
+
+  </nav>
+
+  <div class="info-block">
+    <div class="info-row">
+      <span class="info-label">대상</span>
+      <span>초등학생 ~ 노년층 (계양산성을 걷는 데 무리 없는 전 연령)</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">장소</span>
+      <span>계양산성박물관 및 계양산성 주변</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">기간</span>
+      <span>2026년 8 ~ 11월 · 12회차 연속</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">정원</span>
+      <span>1기 15명 / 2기 15명 · 선착순</span>
+    </div>
+  </div>
+
+  <footer class="footer">
+    문의 · 010-8796-8564<br>
+    이아예술컴퍼니 @2a_art_company
+  </footer>
+
+</main>
+</body>
+</html>
